@@ -1,6 +1,6 @@
 # Hi there, I'm Sandeep Maity 👋
 
-### Cloud and AI solutions architect
+### Cloud, DevOps & AI engineer
 
 I design AWS platforms and ship GenAI/RAG to production. I've spent 10+ years building and running systems in the cloud, and most of my work now sits where cloud architecture, DevOps and AI meet.
 
