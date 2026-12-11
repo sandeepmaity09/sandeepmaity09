@@ -1,4 +1,4 @@
-# Hi there, I'm Sandeep Maity👋
+# Hi there, I'm Sandeep Maity 👋
 
 ### Cloud and AI solutions architect
 
